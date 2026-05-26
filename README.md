@@ -1,5 +1,5 @@
 # PetsHUB
-> A full-stack pet adoption and management platform with separate Admin and User roles, built using Java JSP/Servlets and MySQL.
+> A full-stack pet adoption and food management platform with separate Admin and User roles, built using Java JSP/Servlets and MySQL.
 
 -----
 
